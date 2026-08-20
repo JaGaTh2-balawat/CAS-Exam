@@ -12,3 +12,4 @@ numbers = [2, 4, 3, 5, 7, 8, -1]
 target = 6
 result = find_pairs(numbers, target)
 print(result)
+hi hello
